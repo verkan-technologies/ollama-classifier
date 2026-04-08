@@ -1,0 +1,2 @@
+# Runtime dependencies (mirrors pyproject.toml [project.dependencies])
+ollama>=0.3.0
